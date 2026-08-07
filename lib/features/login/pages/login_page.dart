@@ -215,6 +215,26 @@ class LoginPage extends StatelessWidget {
                                 textAlign: TextAlign.center,
                               ),
                             ),
+                            const SizedBox(height: 16),
+                            // Subscription info
+                            Center(
+                              child: Text.rich(
+                                TextSpan(
+                                  style: TextStyle(color: Colors.grey[400], fontSize: 12, height: 1.5),
+                                  children: const [
+                                    TextSpan(text: 'Subscriptions are available at\n'),
+                                    TextSpan(
+                                      text: 'cronusmarketintelligence.com',
+                                      style: TextStyle(
+                                        color: Color(0xFF4384F5),
+                                        fontWeight: FontWeight.w500,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                textAlign: TextAlign.center,
+                              ),
+                            ),
                           ],
                         ),
                       ),
